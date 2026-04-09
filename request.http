@@ -1,0 +1,6 @@
+POST http://localhost:3000/shorten
+Content-Type: application/json
+
+{
+    "url": "https://chatgpt.com/c/69cd5bf0-7e54-83e9-b432-ec7c310bf407"
+}
